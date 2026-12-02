@@ -1,0 +1,14 @@
+{
+  "_note": "장비 목록은 사용자 확인 기준. 통신 사양은 실제 장비 확인 후 serial_config 를 채운다 (미검증).",
+  "_verified_serial": {"date": "2026-12-01", "config": {"baudrate": 2400, "bytesize": 8, "parity": "none", "stopbits": 1}, "sample_line": "RE,0446, 014.00,-,--", "note": "minicom 으로 확인. 어느 장비(M01~M08)인지는 미기록. 뒤 두 필드 의미 미확인."},
+  "devices": [
+    {"id": "M01", "model": "TDT60CN3-G",   "capacity": "60",   "unit": "N·cm"},
+    {"id": "M02", "model": "TDT600CN3-G",  "capacity": "600",  "unit": "N·cm"},
+    {"id": "M03", "model": "DOTE20N3-G",   "capacity": "20",   "unit": "N·m"},
+    {"id": "M04", "model": "DOTE50N3-G",   "capacity": "50",   "unit": "N·m"},
+    {"id": "M05", "model": "DOTE100N3-G",  "capacity": "100",  "unit": "N·m"},
+    {"id": "M06", "model": "DOTE200N3-G",  "capacity": "200",  "unit": "N·m"},
+    {"id": "M07", "model": "DOTE500N3-G",  "capacity": "500",  "unit": "N·m"},
+    {"id": "M08", "model": "DOTE1000N4-G", "capacity": "1000", "unit": "N·m"}
+  ]
+}

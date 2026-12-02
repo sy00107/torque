@@ -1,0 +1,39 @@
+{
+  "default": {
+    "name": "기본 프로파일 (사전부하 3 + 5점 x 4회)",
+    "note": "사용자가 설명한 현행 절차. 적용 표준/방향/판정은 현장 절차서 확인 후 확정.",
+    "stages": [
+      {
+        "kind": "preload",
+        "pct": 100,
+        "count": 3
+      },
+      {
+        "kind": "main",
+        "pct": 100,
+        "count": 4
+      },
+      {
+        "kind": "main",
+        "pct": 80,
+        "count": 4
+      },
+      {
+        "kind": "main",
+        "pct": 60,
+        "count": 4
+      },
+      {
+        "kind": "main",
+        "pct": 40,
+        "count": 4
+      },
+      {
+        "kind": "main",
+        "pct": 20,
+        "count": 4
+      }
+    ],
+    "auto_points": true
+  }
+}
